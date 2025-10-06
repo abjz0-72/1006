@@ -1,2 +1,8 @@
-images/https://share.google/AM6nBKfLjThmEtdTE
-images2/https://share.google/W1sfFqEVJZvzxyKoG
+/nova-site/
+ ├─ index.html
+ ├─ about.html
+ ├─ contact.html
+ ├─ style.css
+ └─ images/
+     └─ logo.png
+<img src="images/logo.png" alt="網站 Logo">
